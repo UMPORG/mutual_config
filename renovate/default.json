@@ -7,9 +7,11 @@
   "extends": ["config:recommended", "docker:pinDigests", ":dependencyDashboard"],
   "timezone": "Europe/Lisbon",
   "schedule": ["* 0-6 * * 1"],
-  "dependencyDashboard": true,
-  "dependencyDashboardTitle": "Painel de dependências (Renovate)",
-  "dependencyDashboardHeader": "Este painel lista as atualizações de dependências detetadas pelo Renovate. As atualizações major de TypeScript, Node.js, Bun e pnpm só avançam depois de aprovadas aqui.",
+  "dependencyDashboard": {
+    "enabled": true,
+    "title": "Painel de dependências (Renovate)",
+    "header": "Este painel lista as atualizações de dependências detetadas pelo Renovate. As atualizações major de TypeScript, Node.js, Bun e pnpm só avançam depois de aprovadas aqui."
+  },
   "labels": ["dependências"],
   "commitMessagePrefix": "chore(deps):",
   "commitMessageAction": "atualizar",
