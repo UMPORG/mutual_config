@@ -15,8 +15,8 @@
       "nota": "Só no mutual_cerebro. packageManager deve ser bun@1.4.4 (não pnpm)."
     },
     "pnpm": {
-      "versao": "12.11.2",
-      "packageManager": "pnpm@12.11.2",
+      "versao": "12.15.0",
+      "packageManager": "pnpm@12.15.0",
       "nota": "Última estável."
     }
   },
